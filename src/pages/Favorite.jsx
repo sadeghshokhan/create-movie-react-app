@@ -1,9 +1,9 @@
-import React from 'react'
+import '../css/Favorites.css'
 
-function Favorite() {
+function Favorites() {
   return (
-    <div>Favorite</div>
+    <div className='favorite-empty'><h2>favorite movie</h2></div>
   )
 }
 
-export default Favorite
+export default Favorites

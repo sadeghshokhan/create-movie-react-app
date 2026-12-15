@@ -1,4 +1,4 @@
-import React from 'react'
+import '../css/MovieCard.css'
 
 function MovieCard({movie}) {
 
@@ -18,7 +18,7 @@ function MovieCard({movie}) {
         </div>
         <div className='movie-info'>
             <h3>{movie.title}</h3>
-            <p>{movie.release-date}</p>
+            <p>{movie.release}</p>
         </div>
     </div>
   )
