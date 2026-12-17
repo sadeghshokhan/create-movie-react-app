@@ -11,14 +11,14 @@ function MovieCard({movie}) {
   return (
     <div className='movie-card'>
         <div className='movie-poster'>
-            <img src={movie.url} alt="poster film" />
+            <img src={`https://image.tmdb.org/t/p/w500${movie.poster_path}`} alt="poster film" />
             <div className='movie-overlay'>
                 <button className='favorite-btn' onClick={onFavoriteClick}></button>
             </div>
         </div>
         <div className='movie-info'>
             <h3>{movie.title}</h3>
-            <p>{movie.release}</p>
+            <p>{movie.release_date?.split("-")[0] || "unknown"}</p>
         </div>
     </div>
   )
