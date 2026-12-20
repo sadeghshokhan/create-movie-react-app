@@ -27,19 +27,19 @@ function Home() {
     }, [])
 
 
-     async function handlesearch(e) {
+    async function handlesearch(e) {
         e.preventDefault();
-        if(!searchQuery.trim()) return ;
-        if(loading) return;
+        if (!searchQuery.trim()) return;
+        if (loading) return;
         setLoading(true);
 
-        try{
+        try {
             const searchResult = await searchMovies(searchQuery);
             setMovie(searchResult)
-            
-        }catch(err){
+
+        } catch (err) {
             setError("Failed to search movies");
-        }finally{
+        } finally {
             setLoading(false)
         }
 
